@@ -1,80 +1,139 @@
-<div class="grid">
-  <!-- Experience -->
-  <section class="card" aria-label="Work Experience - Amazon">
-    <h2>Experience</h2>
-    <article>
-      <h3>Program Manager – SPS</h3>
-      <p><strong>Amazon India Pvt Ltd, Hyderabad, India</strong> — Oct 2018 – Mar 2023</p>
-      <ul>
-        <li>Directed cross-functional teams to deliver successful pilot projects and process enhancements.</li>
-        <li>Implemented Agile frameworks, improving workflow adherence and team productivity.</li>
-        <li>Conducted training and change management initiatives for new operational processes.</li>
-        <li>Achieved KPIs through streamlined communication and stakeholder management.</li>
-      </ul>
-    </article>
-    <article>
-      <h3>Grill Cook (Full-Time)</h3>
-      <p><strong>Rudy, Mississauga, ON, Canada</strong> — Jan 2025 – Present</p>
-      <ul>
-        <li>Managed daily kitchen operations, delivering high standards of quality, service, and safety in a busy Canadian environment.</li>
-        <li>Collaborated effectively with team members to ensure smooth workflow and excellent customer satisfaction.</li>
-        <li>Trained and mentored new staff, fostering teamwork and adherence to local health and safety standards.</li>
-        <li>Demonstrated adaptability and problem-solving skills by managing fast-paced shifts and guest concerns effectively.</li>
-      </ul>
-    </article>
-    <article>
-      <h3>Process Associate – Accounts Receivable (Project Coordination & Process Improvement Support)</h3>
-      <p><strong>Genpact India Pvt Ltd, Hyderabad, India</strong> — Sep 2016 – Oct 2018</p>
-      <ul>
-        <li>Coordinated financial transaction reconciliations with 100% accuracy and timely completion.</li>
-        <li>Supported process improvement projects by analyzing workflows and recommending enhancements.</li>
-        <li>Developed and maintained management dashboards to monitor team performance and operational metrics.</li>
-        <li>Liaised effectively between clients and internal teams to manage escalations and improve customer satisfaction.</li>
-        <li>Assisted in training new associates and promoting adherence to policies.</li>
-        <li>Collaborated with cross-functional teams to ensure smooth operations.</li>
-      </ul>
-    </article>
-  </section>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vineeth Reddy | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: 'Segoe UI', Arial, sans-serif; background: #fafafa; margin: 0; color: #222; }
+    .insta-profile-header {
+      display: flex; align-items: center; justify-content: center;
+      padding: 40px 0 10px 0; background: #fff; border-bottom: 1px solid #dbdbdb;
+    }
+    .insta-profile-pic {
+      width: 130px; height: 130px; border-radius: 50%; border: 2px solid #dbdbdb;
+      background: #eee url('https://via.placeholder.com/130') center/cover;
+      margin-right: 40px;
+    }
+    .insta-bio-wrap { display: flex; flex-direction: column; }
+    .insta-username { font-size: 2rem; font-weight: 600; }
+    .insta-btns { margin: 12px 0; }
+    .insta-btn {
+      padding: 8px 18px; margin-right: 9px; background: #0095f6; border: none;
+      color: #fff; border-radius: 5px; font-weight: 600; cursor: pointer;
+      transition: background 0.15s;
+    }
+    .insta-btn:last-child { background: #efefef; color: #262626; }
+    .insta-bio { color: #444; margin-top: 12px; }
+    .insta-data-bar { display: flex; gap: 50px; margin-top: 14px; font-size: 1.1em; }
+    .insta-data-bar div { font-weight: 500; }
 
-  <!-- Skills -->
-  <section class="card" aria-label="Key Skills">
-    <h2>Key Skills</h2>
-    <div class="skills">
-      <span class="skill-tag">Project Management</span>
-      <span class="skill-tag">Agile & Scrum</span>
-      <span class="skill-tag">Lean Methodologies</span>
-      <span class="skill-tag">KPI Tracking</span>
-      <span class="skill-tag">Team Leadership</span>
-      <span class="skill-tag">Stakeholder Engagement</span>
-      <span class="skill-tag">Process Optimization</span>
-      <span class="skill-tag">Customer Service</span>
-      <span class="skill-tag">Scheduling</span>
-      <span class="skill-tag">MS Project</span>
-      <span class="skill-tag">Jira</span>
-      <span class="skill-tag">Tableau</span>
-      <span class="skill-tag">Power BI</span>
-      <span class="skill-tag">Confluence</span>
-      <span class="skill-tag">SharePoint</span>
+    .insta-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 22px; padding: 30px; margin: 0 auto; max-width: 1100px;
+    }
+    .insta-post {
+      background: #fff; border: 1px solid #dbdbdb;
+      border-radius: 6px; overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      display: flex; flex-direction: column;
+      transition: box-shadow 0.2s;
+    }
+    .insta-post:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.10);}
+    .insta-post-img {
+      width: 100%; height: 180px; background: #ececec url('https://via.placeholder.com/500') center/cover no-repeat;
+      display: block;
+    }
+    .insta-post-body { padding: 16px; }
+    .insta-post-title { font-size: 1.1em; font-weight: 600; margin: 0 0 8px 0;}
+    .insta-post-desc { font-size: 0.96em; color: #444; margin: 0 0 6px 0;}
+    .insta-icons-bar {
+      display: flex; gap: 10px; margin-top: 8px; color: #888;
+      font-size: 1.06em; align-items: center;
+    }
+    .insta-icons-bar span { user-select: none;}
+    @media (max-width: 700px){
+      .insta-profile-header { flex-direction: column; align-items: flex-start; padding: 25px 15px;}
+      .insta-profile-pic { margin: 0 0 12px 0; }
+      .insta-grid { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="insta-profile-header">
+    <div class="insta-profile-pic" style="background-image:url('https://via.placeholder.com/130');"></div>
+    <div class="insta-bio-wrap">
+      <span class="insta-username">vineeth_reddy_pm</span>
+      <div class="insta-btns">
+        <button class="insta-btn" onclick="window.location.href='mailto:reddy.vineeth55@gmail.com'">Message</button>
+        <button class="insta-btn" onclick="window.location.href='https://linkedin.com/in/yourprofile'">Contact</button>
+      </div>
+      <div class="insta-data-bar">
+        <div><strong>4</strong> posts</div>
+        <div><strong>350+</strong> connections</div>
+        <div><strong>Canada</strong></div>
+      </div>
+      <div class="insta-bio">
+        Project Manager | PMP | Open to work<br>
+        Ready to interview & start immediately<br>
+        Based in Mississauga, ON, Canada
+      </div>
     </div>
-  </section>
+  </div>
 
-  <!-- Certifications -->
-  <section class="card" aria-label="Certifications">
-    <h2>Certifications</h2>
-    <ul>
-      <li>Project Management Professional (PMP), PMI — July 2025</li>
-      <li>P.G Diploma in Business Analytics, Seneca Polytechnic, ON, Canada — Dec 2024</li>
-      <li>P.G Diploma in Project Management, Sheridan College, ON, Canada — Dec 2023</li>
-    </ul>
-  </section>
+  <div class="insta-grid">
+    <!-- Experience Post -->
+    <div class="insta-post">
+      <div class="insta-post-img" style="background-image:url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?fit=crop&w=500&q=80')"></div>
+      <div class="insta-post-body">
+        <div class="insta-post-title">Amazon India – Program Manager</div>
+        <div class="insta-post-desc">Led cross-functional teams, implemented Agile, and drove process improvements for 5 years.</div>
+        <div class="insta-icons-bar">
+          <span>❤️</span>
+          <span>💬</span>
+          <span>Oct 2018–Mar 2023</span>
+        </div>
+      </div>
+    </div>
 
-  <!-- Projects -->
-  <section class="card" aria-label="Selected Projects">
-    <h2>Selected Projects</h2>
-    <ul>
-      <li>Led a cross-functional team at Sheridan Polytechnic project reducing finance migration lead times by 25%.</li>
-      <li>Spearheaded case prioritization and automation at Amazon India improving SLA compliance and team collaboration.</li>
-    </ul>
-  </section>
+    <!-- Canadian Experience Post -->
+    <div class="insta-post">
+      <div class="insta-post-img" style="background-image:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?fit=crop&w=500&q=80')"></div>
+      <div class="insta-post-body">
+        <div class="insta-post-title">Rudy, Mississauga – Grill Cook</div>
+        <div class="insta-post-desc">Canadian work experience: teamwork, high standards, and customer service excellence.</div>
+        <div class="insta-icons-bar">
+          <span>❤️</span>
+          <span>💬</span>
+          <span>Jan 2025–Present</span>
+        </div>
+      </div>
+    </div>
 
-</div>
+    <!-- Education -->
+    <div class="insta-post">
+      <div class="insta-post-img" style="background-image:url('https://images.unsplash.com/photo-1464983953574-0892a716854b?fit=crop&w=500&q=80')"></div>
+      <div class="insta-post-body">
+        <div class="insta-post-title">Education & Certifications</div>
+        <div class="insta-post-desc">PMP (PMI), PG Diplomas in Project Management & Analytics (Canada), B.Com (India).</div>
+        <div class="insta-icons-bar">
+          <span>📜</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Highlighted Project Post -->
+    <div class="insta-post">
+      <div class="insta-post-img" style="background-image:url('https://images.unsplash.com/photo-1465101046530-73398c7f28ca?fit=crop&w=500&q=80')"></div>
+      <div class="insta-post-body">
+        <div class="insta-post-title">Sheridan Polytechnic Project</div>
+        <div class="insta-post-desc">Cut finance migration lead times by 25% with cross-functional collaboration and automation.</div>
+        <div class="insta-icons-bar">
+          <span>💡</span>
+          <span>👏</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
